@@ -1,2 +1,3 @@
-email :
-gitID :
+email : jinho040905@gmail.com
+gitID : kimjinho255
+!
